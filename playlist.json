@@ -1293,5 +1293,865 @@
     "title": "A gata do BMW",
     "category": "GUILHERME SILVA",
     "file": "audios/guilherme silva/A gata do BMW.mp3"
+  },
+  {
+    "title": "Agro Beat, VITT - Mulher sem Ciume",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Agro Beat, VITT - Mulher sem Ciume.mp3"
+  },
+  {
+    "title": "Agro Beat, VY BEATS, Dj BeckerW - Peça íntima",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Agro Beat, VY BEATS, Dj BeckerW - Peça íntima.mp3"
+  },
+  {
+    "title": "Agro Beat, VY BEATS, VYOLO - Eu Te S3guro",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Agro Beat, VY BEATS, VYOLO - Eu Te S3guro.mp3"
+  },
+  {
+    "title": "Agro Beat, VY BEATS, VYOLO - Tubaroes",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Agro Beat, VY BEATS, VYOLO - Tubaroes.mp3"
+  },
+  {
+    "title": "AgroPlay, Ana Castela, Rodolfo Alessi - Me Gusta",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/AgroPlay, Ana Castela, Rodolfo Alessi - Me Gusta.mp3"
+  },
+  {
+    "title": "AgroPlay, Luan Pereira - Silverado",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/AgroPlay, Luan Pereira - Silverado.mp3"
+  },
+  {
+    "title": "Ana Castela - Olha Onde Eu Tô",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Ana Castela - Olha Onde Eu Tô.mp3"
+  },
+  {
+    "title": "Ana Castela, PEDRO SAMPAIO - Carinha de Bebê",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Ana Castela, PEDRO SAMPAIO - Carinha de Bebê.mp3"
+  },
+  {
+    "title": "Belle Kaffer, Ana Castela, Charles New - Não Para",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Belle Kaffer, Ana Castela, Charles New - Não Para.mp3"
+  },
+  {
+    "title": "Brenno & Matheus, DJ Ari SL - Descer Pra BC",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Brenno & Matheus, DJ Ari SL - Descer Pra BC.mp3"
+  },
+  {
+    "title": "Bruno & Barretto, Rodrigo Gorky, Arthur Pampolin Gomes - Farra, Pinga E Foguete",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Bruno & Barretto, Rodrigo Gorky, Arthur Pampolin Gomes - Farra, Pinga E Foguete.mp3"
+  },
+  {
+    "title": "Bruno & Marrone, Zé Felipe, Mc Jacaré, Loirin prod - Desilusão (MTG) (feat. Loirin Prod)",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Bruno & Marrone, Zé Felipe, Mc Jacaré, Loirin prod - Desilusão (MTG) (feat. Loirin Prod).mp3"
+  },
+  {
+    "title": "Dan Lellis, Brenno & Matheus, DJ Ari SL, Rincon - Ano Novo Vida Nova",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Dan Lellis, Brenno & Matheus, DJ Ari SL, Rincon - Ano Novo Vida Nova.mp3"
+  },
+  {
+    "title": "DANI DJ, DJ-How - Sonho de Amor",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/DANI DJ, DJ-How - Sonho de Amor.mp3"
+  },
+  {
+    "title": "Davi Kneip, Dj Danny Albuquerque, Mari Fernandez - Página de Ex",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Davi Kneip, Dj Danny Albuquerque, Mari Fernandez - Página de Ex.mp3"
+  },
+  {
+    "title": "DENNIS, Ana Castela, Mc Gw - RAM TCHUM",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/DENNIS, Ana Castela, Mc Gw - RAM TCHUM.mp3"
+  },
+  {
+    "title": "DENNIS, Luan Pereira - F1000",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/DENNIS, Luan Pereira - F1000.mp3"
+  },
+  {
+    "title": "Dj Allan Duarte, Israel & Rodolffo, Allan Duarte - Batom de Cereja",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Dj Allan Duarte, Israel & Rodolffo, Allan Duarte - Batom de Cereja.mp3"
+  },
+  {
+    "title": "Dj Chris No Beat, Ana Castela - Agronejo",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Dj Chris No Beat, Ana Castela - Agronejo.mp3"
+  },
+  {
+    "title": "Dj Chris No Beat, Ana Castela - Clima De Rodeio",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Dj Chris No Beat, Ana Castela - Clima De Rodeio.mp3"
+  },
+  {
+    "title": "DJ Lucas Beat, Ana Castela - Boiadeira",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/DJ Lucas Beat, Ana Castela - Boiadeira.mp3"
+  },
+  {
+    "title": "DJ Lucas Beat, Clayton & Romário, Jorge & Mateus - Água nos Zói",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/DJ Lucas Beat, Clayton & Romário, Jorge & Mateus - Água nos Zói.mp3"
+  },
+  {
+    "title": "DJ Lucas Beat, Felipe e Rodrigo - Média Boa",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/DJ Lucas Beat, Felipe e Rodrigo - Média Boa.mp3"
+  },
+  {
+    "title": "DJ Lucas Beat, João Bosco & Vinícius - Bloqueia Eu",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/DJ Lucas Beat, João Bosco & Vinícius - Bloqueia Eu.mp3"
+  },
+  {
+    "title": "DJ MT DE ARACRUZ - SO FÉ",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/DJ MT DE ARACRUZ - SO FÉ.mp3"
+  },
+  {
+    "title": "Dj Ryan, VYOLO - Barulho do Foguete",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Dj Ryan, VYOLO - Barulho do Foguete.mp3"
+  },
+  {
+    "title": "Djay L Beats - Cê Tá Cruzando a Fronteira",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Djay L Beats - Cê Tá Cruzando a Fronteira.mp3"
+  },
+  {
+    "title": "DORADO MUSIC DJ, Cool 7rack, Dany Freitas - Fala Mal de Mim",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/DORADO MUSIC DJ, Cool 7rack, Dany Freitas - Fala Mal de Mim.mp3"
+  },
+  {
+    "title": "Guilherme & Benuto, Grupo Menos É Mais, Matheus Fernandes - Grau de Maluca",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Guilherme & Benuto, Grupo Menos É Mais, Matheus Fernandes - Grau de Maluca.mp3"
+  },
+  {
+    "title": "Guilherme & Benuto, Xand Avião, DJ Lucas Beat, Hyago Gomes, JC NO BEAT - Assunto Delicado",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Guilherme & Benuto, Xand Avião, DJ Lucas Beat, Hyago Gomes, JC NO BEAT - Assunto Delicado.mp3"
+  },
+  {
+    "title": "Gustavo Mioto, Grupo Menos É Mais - Nada Com Nada",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Gustavo Mioto, Grupo Menos É Mais - Nada Com Nada.mp3"
+  },
+  {
+    "title": "Gustavo Mioto, Mari Fernandez, DENNIS - Eu Gosto Assim",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Gustavo Mioto, Mari Fernandez, DENNIS - Eu Gosto Assim.mp3"
+  },
+  {
+    "title": "Gusttavo Lima, Jorge & Mateus, Mister Jam - Inventor Dos Amores",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Gusttavo Lima, Jorge & Mateus, Mister Jam - Inventor Dos Amores.mp3"
+  },
+  {
+    "title": "Gusttavo Lima, Luis Fonsi - Vagabundo",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Gusttavo Lima, Luis Fonsi - Vagabundo.mp3"
+  },
+  {
+    "title": "Gusttavo Lima, Maori, DJ KIK PROD, Doug Hits - Ficha Limpa",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Gusttavo Lima, Maori, DJ KIK PROD, Doug Hits - Ficha Limpa.mp3"
+  },
+  {
+    "title": "Jorge & Mateus - Amo Noite E Dia",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Jorge & Mateus - Amo Noite E Dia.mp3"
+  },
+  {
+    "title": "Kaique e Felipe, CountryBeat - Role Perfeito",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Kaique e Felipe, CountryBeat - Role Perfeito.mp3"
+  },
+  {
+    "title": "Kaique e Felipe, Luan Pereira - Saveiro",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Kaique e Felipe, Luan Pereira - Saveiro.mp3"
+  },
+  {
+    "title": "Leonardo, Ruxell - Zuar E Beber",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Leonardo, Ruxell - Zuar E Beber.mp3"
+  },
+  {
+    "title": "Leozinn No Beat, Gino & Geno, Faisca DJ - Bebo Pra Carai",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Leozinn No Beat, Gino & Geno, Faisca DJ - Bebo Pra Carai.mp3"
+  },
+  {
+    "title": "Leozinn No Beat, Manu - Daqui pra Sempre",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Leozinn No Beat, Manu - Daqui pra Sempre.mp3"
+  },
+  {
+    "title": "Leozinn No Beat, Mayke & Rodrigo - Gostosa Demais",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Leozinn No Beat, Mayke & Rodrigo - Gostosa Demais.mp3"
+  },
+  {
+    "title": "Leozinn No Beat, Naiara Azevedo, Ana Castela - Palhaça",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Leozinn No Beat, Naiara Azevedo, Ana Castela - Palhaça.mp3"
+  },
+  {
+    "title": "Luan Pereira - FAZENDEIRO",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Luan Pereira - FAZENDEIRO.mp3"
+  },
+  {
+    "title": "Luan Pereira, Ana Castela - DEPOIS DO RODEIO",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Luan Pereira, Ana Castela - DEPOIS DO RODEIO.mp3"
+  },
+  {
+    "title": "Luan Pereira, CountryBeat - PEDACIN DO COUNTRY",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Luan Pereira, CountryBeat - PEDACIN DO COUNTRY.mp3"
+  },
+  {
+    "title": "Luan Pereira, Mc Daniel - ENTRA NA DEFENDER",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Luan Pereira, Mc Daniel - ENTRA NA DEFENDER.mp3"
+  },
+  {
+    "title": "Luan Pereira, Mc Daniel - VOCÊ E SUA AMIGUINHA",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Luan Pereira, Mc Daniel - VOCÊ E SUA AMIGUINHA.mp3"
+  },
+  {
+    "title": "Luan Pereira, MC Ryan SP, Mc Daniel - DENTRO DA HILUX",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Luan Pereira, MC Ryan SP, Mc Daniel - DENTRO DA HILUX.mp3"
+  },
+  {
+    "title": "Luan Pereira, MC Tuto, Mc Jacaré, DJ Japa NK - SENTA PRO COUNTRY",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Luan Pereira, MC Tuto, Mc Jacaré, DJ Japa NK - SENTA PRO COUNTRY.mp3"
+  },
+  {
+    "title": "Luiz Henrique e Leo, Leozinn No Beat - Hoje Eu Tô Terrível",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Luiz Henrique e Leo, Leozinn No Beat - Hoje Eu Tô Terrível.mp3"
+  },
+  {
+    "title": "Léo & Raphael, Luan Pereira, AgroPlay - Tipo Yellowstone",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Léo & Raphael, Luan Pereira, AgroPlay - Tipo Yellowstone.mp3"
+  },
+  {
+    "title": "M4Uz - Evidências",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/M4Uz - Evidências.mp3"
+  },
+  {
+    "title": "Marília Mendonça, Alok - Morango do Nordeste",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Marília Mendonça, Alok - Morango do Nordeste.mp3"
+  },
+  {
+    "title": "Marília Mendonça, Alok - Supera",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Marília Mendonça, Alok - Supera.mp3"
+  },
+  {
+    "title": "Maurício & Eduardo, GUDI, Dan Lellis - Só Eu e Você",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Maurício & Eduardo, GUDI, Dan Lellis - Só Eu e Você.mp3"
+  },
+  {
+    "title": "Mulettasc - PEÃO TODO TATUADO",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Mulettasc - PEÃO TODO TATUADO.mp3"
+  },
+  {
+    "title": "Naiara Azevedo, DENNIS - 50 Reais",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Naiara Azevedo, DENNIS - 50 Reais.mp3"
+  },
+  {
+    "title": "Open Farra, Bruno & Barretto, Mc Danny - Fivela do Cowboy",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Open Farra, Bruno & Barretto, Mc Danny - Fivela do Cowboy.mp3"
+  },
+  {
+    "title": "Open Farra, Fiduma & Jeca - Cortando as BR",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Open Farra, Fiduma & Jeca - Cortando as BR.mp3"
+  },
+  {
+    "title": "Rafa e Junior, Hugo & Guilherme, DJ Ari SL - Ama Um Maloqueiro",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Rafa e Junior, Hugo & Guilherme, DJ Ari SL - Ama Um Maloqueiro.mp3"
+  },
+  {
+    "title": "Rincon, Ana Castela, DJ BOSS - Não é Pressa, é Pressão",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Rincon, Ana Castela, DJ BOSS - Não é Pressa, é Pressão.mp3"
+  },
+  {
+    "title": "Thippo - Notificação Preferida",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Thippo - Notificação Preferida.mp3"
+  },
+  {
+    "title": "VYOLO - Aproveita",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/VYOLO - Aproveita.mp3"
+  },
+  {
+    "title": "VYOLO - Calcinha de Rend4",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/VYOLO - Calcinha de Rend4.mp3"
+  },
+  {
+    "title": "VYOLO, Agro Beat, Dj Paiva - Saudade do Carai",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/VYOLO, Agro Beat, Dj Paiva - Saudade do Carai.mp3"
+  },
+  {
+    "title": "VYOLO, Breno e Rafael, Dj Paiva - Chegou verão",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/VYOLO, Breno e Rafael, Dj Paiva - Chegou verão.mp3"
+  },
+  {
+    "title": "VYOLO, Dj Paiva - Eu Vou Beber Até Te Esquecer",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/VYOLO, Dj Paiva - Eu Vou Beber Até Te Esquecer.mp3"
+  },
+  {
+    "title": "VYOLO, Dj Paiva - Mega Cadeira Cativa",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/VYOLO, Dj Paiva - Mega Cadeira Cativa.mp3"
+  },
+  {
+    "title": "VYOLO, Dj Paiva - Não namora",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/VYOLO, Dj Paiva - Não namora.mp3"
+  },
+  {
+    "title": "VYOLO, Leozinn No Beat, Luccas & Rodrigo - Cara da Serenata",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/VYOLO, Leozinn No Beat, Luccas & Rodrigo - Cara da Serenata.mp3"
+  },
+  {
+    "title": "Zé Ricardo & Thiago, DIEGO DE SOUZA - Sinal Disfarçado",
+    "category": "SERTAMIX",
+    "file": "audios/sertamix/Zé Ricardo & Thiago, DIEGO DE SOUZA - Sinal Disfarçado.mp3"
+  },
+  {
+    "title": "00-Henrique e Juliano - AQUELA PESSOA",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/00-Henrique e Juliano - AQUELA PESSOA.mp3"
+  },
+  {
+    "title": "00-Henrique e Juliano - Até Você Voltar",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/00-Henrique e Juliano - Até Você Voltar.mp3"
+  },
+  {
+    "title": "00-Henrique e Juliano - Cuida Bem Dela",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/00-Henrique e Juliano - Cuida Bem Dela.mp3"
+  },
+  {
+    "title": "00-Henrique e Juliano - LIBERDADE PROVISÓRIA",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/00-Henrique e Juliano - LIBERDADE PROVISÓRIA.mp3"
+  },
+  {
+    "title": "00-Henrique e Juliano - Mudando de Assunto",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/00-Henrique e Juliano - Mudando de Assunto.mp3"
+  },
+  {
+    "title": "00-Henrique e Juliano - NA HORA DA RAIVA",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/00-Henrique e Juliano - NA HORA DA RAIVA.mp3"
+  },
+  {
+    "title": "00-Henrique e Juliano - SEJA EX",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/00-Henrique e Juliano - SEJA EX.mp3"
+  },
+  {
+    "title": "00-Henrique e Juliano - SEU PERFIL",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/00-Henrique e Juliano - SEU PERFIL.mp3"
+  },
+  {
+    "title": "00-Henrique e Juliano - ÚLTIMA SAUDADE",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/00-Henrique e Juliano - ÚLTIMA SAUDADE.mp3"
+  },
+  {
+    "title": "Alex & Medina - Vivi Pra Ver",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Alex & Medina - Vivi Pra Ver.mp3"
+  },
+  {
+    "title": "Allan Coração - As 4 Certezas",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Allan Coração - As 4 Certezas.mp3"
+  },
+  {
+    "title": "Allan Coração - Coração de Pedra - Você não Sabe Amar",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Allan Coração - Coração de Pedra - Você não Sabe Amar.mp3"
+  },
+  {
+    "title": "Allan Coração - Eu Aposto - Da Boca pra Fora",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Allan Coração - Eu Aposto - Da Boca pra Fora.mp3"
+  },
+  {
+    "title": "Allan Coração, Leonardo - Onça Pintada",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Allan Coração, Leonardo - Onça Pintada.mp3"
+  },
+  {
+    "title": "Bruno Rosa - Começar De Novo - Deu Medo",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Bruno Rosa - Começar De Novo - Deu Medo.mp3"
+  },
+  {
+    "title": "Bruno Rosa - Pula a Parte Que Cê Chora",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Bruno Rosa - Pula a Parte Que Cê Chora.mp3"
+  },
+  {
+    "title": "Bruno Rosa part. Alex e Medina - Refém - Reinventar",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Bruno Rosa part. Alex e Medina - Refém - Reinventar.mp3"
+  },
+  {
+    "title": "Carreiro & Capataz - Inevitável - Agora vai - Passou da Conta",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Carreiro & Capataz - Inevitável - Agora vai - Passou da Conta.mp3"
+  },
+  {
+    "title": "Cezar e Paulinho - Juro",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Cezar e Paulinho - Juro.mp3"
+  },
+  {
+    "title": "Clayton & Romário - Chama Eu",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Clayton & Romário - Chama Eu.mp3"
+  },
+  {
+    "title": "Cristiano Araújo - Caso Indefinido",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Cristiano Araújo - Caso Indefinido.mp3"
+  },
+  {
+    "title": "Danilo e Davi - Apaga Apaga Apaga",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Danilo e Davi - Apaga Apaga Apaga.mp3"
+  },
+  {
+    "title": "Danilo e Davi - Eu Não Sou Terapia",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Danilo e Davi - Eu Não Sou Terapia.mp3"
+  },
+  {
+    "title": "Deia Lucena - Meu Homem Gostoso",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Deia Lucena - Meu Homem Gostoso.mp3"
+  },
+  {
+    "title": "Diego e Victor Hugo - Tubarões",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Diego e Victor Hugo - Tubarões.mp3"
+  },
+  {
+    "title": "Dom Vitor & Vinícius - Eu Tinha Você",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Dom Vitor & Vinícius - Eu Tinha Você.mp3"
+  },
+  {
+    "title": "Felipe & Rodrigo - Eu Me Rendo",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Felipe & Rodrigo - Eu Me Rendo.mp3"
+  },
+  {
+    "title": "Felipe & Rodrigo - Gosta de Rua",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Felipe & Rodrigo - Gosta de Rua.mp3"
+  },
+  {
+    "title": "Felipe & Rodrigo - Ignora",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Felipe & Rodrigo - Ignora.mp3"
+  },
+  {
+    "title": "Felipe & Rodrigo - Pós",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Felipe & Rodrigo - Pós.mp3"
+  },
+  {
+    "title": "Felipe Araújo - Marrom de Sol",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Felipe Araújo - Marrom de Sol.mp3"
+  },
+  {
+    "title": "Foi Deus - Te Quero pra Mim",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Foi Deus - Te Quero pra Mim.mp3"
+  },
+  {
+    "title": "George Henrique e Rodrigo - UMA GALERA CHORA",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/George Henrique e Rodrigo - UMA GALERA CHORA.mp3"
+  },
+  {
+    "title": "George Henrique e Rodrigo Feat. Marília Mendonça - Vai Lá Em Casa Hoje",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/George Henrique e Rodrigo Feat. Marília Mendonça - Vai Lá Em Casa Hoje.mp3"
+  },
+  {
+    "title": "Guilherme e Benuto - Deixaria tudo - Programa de Fim de Semana - Ela é Demais",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Guilherme e Benuto - Deixaria tudo - Programa de Fim de Semana - Ela é Demais.mp3"
+  },
+  {
+    "title": "Guilherme e Benuto, Simone Mendes - Manda um Oi",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Guilherme e Benuto, Simone Mendes - Manda um Oi.mp3"
+  },
+  {
+    "title": "Guilherme e Santiago, Mariana Fagundes - Pra Desbotar A Saudade",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Guilherme e Santiago, Mariana Fagundes - Pra Desbotar A Saudade.mp3"
+  },
+  {
+    "title": "Gustavo Mioto - Pedido de Socorro",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Gustavo Mioto - Pedido de Socorro.mp3"
+  },
+  {
+    "title": "Gustavo Mioto - VIÚVA NEGRA",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Gustavo Mioto - VIÚVA NEGRA.mp3"
+  },
+  {
+    "title": "Gusttavo Lima - DESEJO IMORTAL",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Gusttavo Lima - DESEJO IMORTAL.mp3"
+  },
+  {
+    "title": "Hugo e Guilherme - Flash",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Hugo e Guilherme - Flash.mp3"
+  },
+  {
+    "title": "Jeninho - Bar do Arueira",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Jeninho - Bar do Arueira.mp3"
+  },
+  {
+    "title": "Jeninho, Mariana Fagundes - Peão Todo Tatuado",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Jeninho, Mariana Fagundes - Peão Todo Tatuado.mp3"
+  },
+  {
+    "title": "Jorge & Mateus - Tijolão",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Jorge & Mateus - Tijolão.mp3"
+  },
+  {
+    "title": "João Bosco e Vinícius - Amiga Linda",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/João Bosco e Vinícius - Amiga Linda.mp3"
+  },
+  {
+    "title": "João Bosco e Vinícius - Deixaria Tudo - Magia e Mistério - Quero Provar Que Te Amo",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/João Bosco e Vinícius - Deixaria Tudo - Magia e Mistério - Quero Provar Que Te Amo.mp3"
+  },
+  {
+    "title": "João Gustavo e Murilo - Postinho De Gasolina",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/João Gustavo e Murilo - Postinho De Gasolina.mp3"
+  },
+  {
+    "title": "João Henrique - Cem Mil Horas",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/João Henrique - Cem Mil Horas.mp3"
+  },
+  {
+    "title": "João Villa & Rafael - Countrycinha",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/João Villa & Rafael - Countrycinha.mp3"
+  },
+  {
+    "title": "Lauana Prado - Me Leva Pra Casa - Escrito Nas Estrelas - Saudade",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Lauana Prado - Me Leva Pra Casa - Escrito Nas Estrelas - Saudade.mp3"
+  },
+  {
+    "title": "Luan Pereira, Bison e Comassetto - Deu Bão",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Luan Pereira, Bison e Comassetto - Deu Bão.mp3"
+  },
+  {
+    "title": "LUAN PEREIRA, HEITOR SANTOS - HOLLYWOOD",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/LUAN PEREIRA, HEITOR SANTOS - HOLLYWOOD.mp3"
+  },
+  {
+    "title": "Lunna Serena - Feliz Nu Simples",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Lunna Serena - Feliz Nu Simples.mp3"
+  },
+  {
+    "title": "Maiara & Maraisa - 10%",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Maiara & Maraisa - 10%.mp3"
+  },
+  {
+    "title": "Manu Bahtidão, Simone Mendes - Daqui Pra Sempre",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Manu Bahtidão, Simone Mendes - Daqui Pra Sempre.mp3"
+  },
+  {
+    "title": "Mari Fernandez - PÁGINA DE EX",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Mari Fernandez - PÁGINA DE EX.mp3"
+  },
+  {
+    "title": "Mari Queiroz, Jennifer e Stephany - HOMEM SENDO HOMEM",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Mari Queiroz, Jennifer e Stephany - HOMEM SENDO HOMEM.mp3"
+  },
+  {
+    "title": "Maria Cecilia e Rodolfo - Lugar de Mulher",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Maria Cecilia e Rodolfo - Lugar de Mulher.mp3"
+  },
+  {
+    "title": "Mariana Pimenta, Guilherme e Benuto - Já Era",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Mariana Pimenta, Guilherme e Benuto - Já Era.mp3"
+  },
+  {
+    "title": "Marília Mendonça & Maiara e Maraisa - Bebaça",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Marília Mendonça & Maiara e Maraisa - Bebaça.mp3"
+  },
+  {
+    "title": "Marília Mendonça & Maiara e Maraisa - Coração Bandido",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Marília Mendonça & Maiara e Maraisa - Coração Bandido.mp3"
+  },
+  {
+    "title": "Marília Mendonça - Bem Pior Que Eu",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Marília Mendonça - Bem Pior Que Eu.mp3"
+  },
+  {
+    "title": "Marília Mendonça - Eu Sei De Cor",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Marília Mendonça - Eu Sei De Cor.mp3"
+  },
+  {
+    "title": "Marília Mendonça - Foi Por Conveniência",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Marília Mendonça - Foi Por Conveniência.mp3"
+  },
+  {
+    "title": "Marília Mendonça - Graveto",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Marília Mendonça - Graveto.mp3"
+  },
+  {
+    "title": "Marília Mendonça - Leão",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Marília Mendonça - Leão.mp3"
+  },
+  {
+    "title": "Matheus & Kauan - Quarta Cadeira",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Matheus & Kauan - Quarta Cadeira.mp3"
+  },
+  {
+    "title": "Matheus & Kauan - Vou Ter Que Superar",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Matheus & Kauan - Vou Ter Que Superar.mp3"
+  },
+  {
+    "title": "Matheus & Kauan, Ana Castela - Ilusão de Ótica",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Matheus & Kauan, Ana Castela - Ilusão de Ótica.mp3"
+  },
+  {
+    "title": "Monzani e Miguel - Barzinho Engraçado",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Monzani e Miguel - Barzinho Engraçado.mp3"
+  },
+  {
+    "title": "Munhoz & Mariano - Nunca mais eu bebo",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Munhoz & Mariano - Nunca mais eu bebo.mp3"
+  },
+  {
+    "title": "Murilo Huff & Ludmilla - +18",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Murilo Huff & Ludmilla - +18.mp3"
+  },
+  {
+    "title": "Murilo Huff - Saudade Estranha",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Murilo Huff - Saudade Estranha.mp3"
+  },
+  {
+    "title": "Murilo Huff e Matheus Fernandes - Só Com Ela",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Murilo Huff e Matheus Fernandes - Só Com Ela.mp3"
+  },
+  {
+    "title": "Naiara Azevedo, Ana Castela - Palhaça",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Naiara Azevedo, Ana Castela - Palhaça.mp3"
+  },
+  {
+    "title": "Netto Brito, Luan Pereira - MEGA HAIR",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Netto Brito, Luan Pereira - MEGA HAIR.mp3"
+  },
+  {
+    "title": "Olha as Caneta aí",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Olha as Caneta aí.mp3"
+  },
+  {
+    "title": "Panda - Eu te seguro",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Panda - Eu te seguro.mp3"
+  },
+  {
+    "title": "Panda, Ícaro e Gilmar - Baqueado",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Panda, Ícaro e Gilmar - Baqueado.mp3"
+  },
+  {
+    "title": "Pedro Paulo & Alex, Ana Castela - Notícia na Cidade",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Pedro Paulo & Alex, Ana Castela - Notícia na Cidade.mp3"
+  },
+  {
+    "title": "RAFFA TORRES E GUSTAVO MIOTO - MÃOS ERRADAS",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/RAFFA TORRES E GUSTAVO MIOTO - MÃOS ERRADAS.mp3"
+  },
+  {
+    "title": "Simaria - Tô Bem",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Simaria - Tô Bem.mp3"
+  },
+  {
+    "title": "Simaria - Whisky Com Saudade",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Simaria - Whisky Com Saudade.mp3"
+  },
+  {
+    "title": "Simone Mendes - ERRO GOSTOSO",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Simone Mendes - ERRO GOSTOSO.mp3"
+  },
+  {
+    "title": "Simone Mendes - SAUDADE PROIBIDA",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Simone Mendes - SAUDADE PROIBIDA.mp3"
+  },
+  {
+    "title": "Tayrone - Cê Tá Preparada",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Tayrone - Cê Tá Preparada.mp3"
+  },
+  {
+    "title": "Thiago Carvalho - Cadeira Amarelinha",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Thiago Carvalho - Cadeira Amarelinha.mp3"
+  },
+  {
+    "title": "Thácio - Obrigado Deus",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Thácio - Obrigado Deus.mp3"
+  },
+  {
+    "title": "Victor Reis e Murilo Huff - Vestida Pra Matar",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Victor Reis e Murilo Huff - Vestida Pra Matar.mp3"
+  },
+  {
+    "title": "Vinícius Cambaúva feat. Vini & Lucas - MEIO MINUTO",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Vinícius Cambaúva feat. Vini & Lucas - MEIO MINUTO.mp3"
+  },
+  {
+    "title": "Zezé Di Camargo - Irmão da Lua, Amigo das Estrelas",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Zezé Di Camargo - Irmão da Lua, Amigo das Estrelas.mp3"
+  },
+  {
+    "title": "Zé Neto e Cristiano - Barulho do Foguete",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Zé Neto e Cristiano - Barulho do Foguete.mp3"
+  },
+  {
+    "title": "Zé Neto e Cristiano - Cadeira Cativa",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Zé Neto e Cristiano - Cadeira Cativa.mp3"
+  },
+  {
+    "title": "Zé Neto e Cristiano - LARGADO ÀS TRAÇAS",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Zé Neto e Cristiano - LARGADO ÀS TRAÇAS.mp3"
+  },
+  {
+    "title": "Zé Neto e Cristiano - NOTIFICAÇÃO PREFERIDA",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Zé Neto e Cristiano - NOTIFICAÇÃO PREFERIDA.mp3"
+  },
+  {
+    "title": "Zé Neto e Cristiano - Oi Balde",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Zé Neto e Cristiano - Oi Balde.mp3"
+  },
+  {
+    "title": "Zé Neto e Cristiano - Oi, tudo bem-",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Zé Neto e Cristiano - Oi, tudo bem-.mp3"
+  },
+  {
+    "title": "Zé Neto e Cristiano - Pátio do Posto",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Zé Neto e Cristiano - Pátio do Posto.mp3"
+  },
+  {
+    "title": "Zé Neto e Cristiano, Ana Castela - Foi Intenso",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Zé Neto e Cristiano, Ana Castela - Foi Intenso.mp3"
+  },
+  {
+    "title": "Ícaro e Gilmar - Deus Me Livre - Adoro Amar Você - Só Pro Meu Prazer",
+    "category": "SERTANOVAS",
+    "file": "audios/sertanovas/Ícaro e Gilmar - Deus Me Livre - Adoro Amar Você - Só Pro Meu Prazer.mp3"
   }
 ]
