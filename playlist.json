@@ -1,5 +1,10 @@
 [
   {
+    "title": "00-  VAMO DANÇA RAPIDO",
+    "category": "CATHACA",
+    "file": "audios/cathaca/00-  VAMO DANÇA RAPIDO.mp3"
+  },
+  {
     "title": "00- Alô Meu Amor FALA",
     "category": "CATHACA",
     "file": "audios/cathaca/00- Alô Meu Amor FALA.mp3"
@@ -23,11 +28,6 @@
     "title": "00-Vem Morena",
     "category": "CATHACA",
     "file": "audios/cathaca/00-Vem Morena.mp3"
-  },
-  {
-    "title": "@0-  VAMO DANÇA RAPIDO",
-    "category": "CATHACA",
-    "file": "audios/cathaca/@0-  VAMO DANÇA RAPIDO.mp3"
   },
   {
     "title": "Alô Meu Amor  ｜ DVD 50 anos Corpo e Alma Feat. Vanderlei Rodrigo",
@@ -73,6 +73,11 @@
     "title": "Vem Morena ⧸ DVD Corpo e Alma 50 anos - Feat. Marcelo Serra",
     "category": "CATHACA",
     "file": "audios/cathaca/Vem Morena ⧸ DVD Corpo e Alma 50 anos - Feat. Marcelo Serra.mp3"
+  },
+  {
+    "title": "00-  VAMO DANÇA RAPIDO",
+    "category": "DIOVANE SEVERO",
+    "file": "audios/diovane severo/00-  VAMO DANÇA RAPIDO.mp3"
   },
   {
     "title": "00-Diovane Dos Teclados - CÊ TA QUERENDO O QUE",
@@ -178,11 +183,6 @@
     "title": "07-  Diovane Dos Teclados - CHEIRO NA VIZINHA",
     "category": "DIOVANE SEVERO",
     "file": "audios/diovane severo/07-  Diovane Dos Teclados - CHEIRO NA VIZINHA.mp3"
-  },
-  {
-    "title": "@0-  VAMO DANÇA RAPIDO",
-    "category": "DIOVANE SEVERO",
-    "file": "audios/diovane severo/@0-  VAMO DANÇA RAPIDO.mp3"
   },
   {
     "title": "00-GLEYSON E SEUS TECLADOS - O SOL JA RAIOU O FORRO CONTINUOU",
